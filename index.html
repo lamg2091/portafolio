@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Carrito de Compras</title>
+    <link rel="stylesheet" href="index.css" />
+    <link rel="shortcut icon" href="./imagen/carrito2.svg" type="image/svg">
+  </head>
+  <body>
+    <header>
+      <h1 class="logo">Fake Store</h1>
+
+      <div class="search-bar">
+        <img src="./images/buscar.svg" alt="buscar" class="icon-search" />
+        <input type="text" id="buscar" placeholder="Buscar productos..." />
+        <img src="./images/microfono.svg" alt="microfono" class="icon-mic" />
+      </div>
+
+      <div class="header-icons">
+        <img src="./images/menu.svg" alt="menu" class="icon" />
+        <div class="car" id="cart-btn">
+          <img src="./images/cart.svg" alt="carrito" class="icon" />
+          <p id="cart-count">0</p>
+        </div>
+        <img src="./images/user.svg" alt="usuario" class="icon" />
+      </div>
+    </header>
+
+    <main>
+      <div id="productos" class="productos"></div>
+
+      <div id="carrito" class="carrito oculto">
+        <h2>Carrito de Compras</h2>
+        <div id="carrito-items"></div>
+        <div class="carrito-total">
+          <p>Total: <span id="total">$0</span></p>
+          <button id="comprar-btn">Comprar</button>
+        </div>
+      </div>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
