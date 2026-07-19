@@ -6,6 +6,7 @@
     <title>Carrito de Compras</title>
     <link rel="stylesheet" href="index.css" />
     <link rel="shortcut icon" href="./imagen/carrito2.svg" type="image/svg">
+    <script src="https://kit.fontawesome.com/830e8ee6db.js" crossorigin="anonymous"></script>
   </head>
   <body>
     <header>
@@ -30,13 +31,19 @@
     <main>
       <div id="productos" class="productos"></div>
 
-      <div id="carrito" class="carrito oculto">
+      <div id="carrito" class="carrito ">
         <h2>Carrito de Compras</h2>
         <div id="carrito-items"></div>
         <div class="carrito-total">
           <p>Total: <span id="total">$0</span></p>
-          <button id="comprar-btn">Comprar</button>
         </div>
+        <div class="container-btn">
+            <button id="comprar-btn">Comprar</button>
+           <button type="reset" id="limpiar-btn">Limpiar</button>
+        </div>
+         <div class="close-carrito">
+       <i class="fa-solid fa-xmark"></i>
+      </div>
       </div>
     </main>
 
